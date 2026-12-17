@@ -26,8 +26,9 @@ I build Java services that connect banking applications to core systems. My work
 
 ### Explore the code
 
-<a href="https://github.com/AngelGota/java-banking-enginner"><img width="49%" src="./profile/bank.svg" alt="Java Banking · BIAN and OpenAPI examples"></a>
-<a href="https://github.com/AngelGota/spring-reactor-project"><img width="49%" align="right" src="./profile/reactor.svg" alt="Project Reactor · Spring, Mono and Flux"></a>
+<p align="center">
+  <a href="https://github.com/AngelGota/java-banking-enginner"><img width="49%" src="./profile/bank.svg" alt="Java Banking · BIAN and OpenAPI examples"></a> <a href="https://github.com/AngelGota/spring-reactor-project"><img width="49%" src="./profile/reactor.svg" alt="Project Reactor · Spring, Mono and Flux"></a>
+</p>
 
 <img width="100%" src="./profile/request.svg" alt="Simulated customer lookup. A mobile app sends a GET request through Azure API Management to a Quarkus service backed by PostgreSQL. The response travels back to the app.">
 
@@ -80,8 +81,9 @@ A stable partition key helps keep events for one account in order. The same part
 <details>
 <summary>Compare languages by repository and commit count</summary>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AngelGota&theme=tokyonight" alt="Repositories by primary language">
-<img width="49%" align="right" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AngelGota&theme=tokyonight" alt="Commits by language">
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AngelGota&theme=tokyonight" alt="Repositories by primary language"> <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AngelGota&theme=tokyonight" alt="Commits by language">
+</p>
 
 </details>
 
