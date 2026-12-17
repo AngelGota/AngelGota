@@ -17,11 +17,7 @@
 
 <img width="100%" src="./profile/divider.svg" alt="">
 
-### Selected projects
-
-<p align="center">
-  <a href="https://github.com/AngelGota/java-banking-enginner"><img width="49%" src="./profile/bank.svg" alt="Java Banking · BIAN and OpenAPI examples"></a> <a href="https://github.com/AngelGota/spring-reactor-project"><img width="49%" src="./profile/reactor.svg" alt="Project Reactor · Spring, Mono and Flux"></a>
-</p>
+### Engineering challenges
 
 <details>
 <summary><strong>API walkthrough</strong> · Trace a customer lookup</summary>
@@ -34,8 +30,6 @@
 **No.** A timeout tells us the lookup failed. We still don't know whether customer 42 exists.
 
 In this example, the service returns `503 Service Unavailable` for a temporary database outage. It reserves `404 Not Found` for a successful lookup that finds no matching record.
-
-[Explore the banking API exercises →](https://github.com/AngelGota/java-banking-enginner)
 
 </details>
 
